@@ -40,6 +40,6 @@ Issues are off in this repository. For questions and ideas, open an issue in
 
 ## License
 
-Not chosen yet. The license is decided before the first code lands. The
-plan favours Apache-2.0, so authors can choose their own license for their
-extensions.
+[Apache-2.0](LICENSE), for the SDK, the template and the examples. Authors
+can choose their own license for the extensions they build with it.
+NETMapper Core itself stays AGPL-3.0-only.

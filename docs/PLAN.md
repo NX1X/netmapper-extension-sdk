@@ -93,9 +93,6 @@ change, also after NETMapper 1.0.
 
 ## Open questions
 
-- The license for the SDK, the template and the examples. The plan favours
-  Apache-2.0, so authors can choose their own license for their extensions.
-  It is decided before the first code lands.
 - Whether the API client is generated from the OpenAPI schema or written by
   hand.
 - When a TypeScript library makes sense.
